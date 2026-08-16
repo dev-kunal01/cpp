@@ -34,6 +34,21 @@
 //     else cout<<num;
 // }
 
+// #include<iostream>
+// using namespace std;
+// int main() {
+//     int cost, sell;
+//     cout<<"Enter the cost price: ";
+//     cin>>cost;
+//     cout<<"Enter the sell price: ";
+//     cin>>sell;
+
+//     if(cost-sell >0) cout<<"You made a profit. ";
+//     else cout<<"You had a loss. ";
+// }
+
+// 2nd way of doing this 
+
 #include<iostream>
 using namespace std;
 int main() {
@@ -43,6 +58,8 @@ int main() {
     cout<<"Enter the sell price: ";
     cin>>sell;
 
-    if(cost-sell >0) cout<<"You made a profit. ";
-    else cout<<"You had a loss. ";
+    if(sell>cost) cout<<"PROFIT";
+    else if(cost>sell) cout<<"LOSS";
+    else cout<<"No profit, no loss";
+
 }
